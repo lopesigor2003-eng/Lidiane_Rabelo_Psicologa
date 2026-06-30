@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-brand-coffee: #4A2C2A;
+  --color-brand-coffee-light: #6E4946;
+  --color-brand-coffee-dark: #311B1A;
+  --color-brand-light: #F5EADF; /* Professional Polish primary background */
+  --color-brand-beige: #EADBC8; /* Richer warm beige */
+  --color-brand-cream: #FAF0E6; /* Exquisite soft warm cream */
+  
+  --shadow-neo-flat: 6px 6px 12px #D1C4B8, -6px -6px 12px #FFFFFF;
+  --shadow-neo-flat-sm: 3px 3px 6px #D1C4B8, -3px -3px 6px #FFFFFF;
+  --shadow-neo-pressed: inset 4px 4px 8px #D1C4B8, inset -4px -4px 8px #FFFFFF;
+  --shadow-neo-pressed-sm: inset 2px 2px 4px #D1C4B8, inset -2px -2px 4px #FFFFFF;
+  
+  --shadow-neo-beige-flat: 6px 6px 12px #D1C4B8, -6px -6px 12px #FFFFFF;
+  --shadow-neo-beige-flat-sm: 3px 3px 6px #D1C4B8, -3px -3px 6px #FFFFFF;
+  --shadow-neo-beige-pressed: inset 4px 4px 8px #D1C4B8, inset -4px -4px 8px #FFFFFF;
+}
+
+/* Custom global styles for smooth scrolling and clean Neumorphism */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-brand-light);
+  color: var(--color-brand-coffee);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-light);
+}
+
+/* Scrollbar customizing */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-light);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-beige);
+  border-radius: 10px;
+  border: 2px solid var(--color-brand-light);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-coffee-light);
+}
